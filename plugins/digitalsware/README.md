@@ -39,7 +39,7 @@ To disconnect: Seller studio, page "API and AI agents", or `claude mcp logout pl
 
 ## What it connects to
 
-The plugin holds no code that runs on your computer. It adds six skills and three servers run by DigitalsWare:
+The plugin contains no program. It adds six skills, which are instructions for Claude, and three servers run by DigitalsWare:
 
 | Server | Address | Sign-in |
 |---|---|---|
@@ -48,6 +48,24 @@ The plugin holds no code that runs on your computer. It adds six skills and thre
 | `shopping` | `https://digitalsware.com/mcp/shopping` | None |
 
 Once you sign in, the `seller` server can read your listings, statistics and sales, including your buyers' names and e-mail addresses, and can change your listings and files. It cannot reach payouts or your identity details.
+
+## What leaves your computer
+
+When Claude Code starts, it connects to the three servers to read their list of tools. Everything else is sent only when you use the plugin:
+
+| When you | What is sent | Where it goes |
+|---|---|---|
+| Search or ask for a price | Your search words, the products and your country | DigitalsWare |
+| Open a shop | Your e-mail address and shop name | DigitalsWare |
+| List or edit a product | The texts and prices | DigitalsWare |
+| Upload a file or an image | The file you chose | DigitalsWare's file storage, hosted by Scaleway in France (`digitalsware-files.s3.fr-par.scw.cloud`) |
+| Translate a listing | The texts of that listing | DigitalsWare |
+| Import a catalogue | The rows of your sheet, or your Lemon Squeezy or Gumroad key. Past customers' names and e-mail addresses only if you ask for that | DigitalsWare, which reads your products from Lemon Squeezy or Gumroad with that key |
+| Buy something | Your e-mail address, your country and the products; your name or VAT number if you give them | DigitalsWare. You pay on Stripe's page |
+
+To upload a file, Claude runs one `curl` command on your computer. DigitalsWare's server provides it, and it sends only the file you chose.
+
+The plugin itself stores nothing. The privacy policy linked below says how long DigitalsWare keeps your data and which companies it works with.
 
 ## What it asks you first
 
