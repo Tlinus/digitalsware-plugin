@@ -4,9 +4,7 @@ Sell digital files on [DigitalsWare](https://digitalsware.com), or find and buy 
 
 ## Install
 
-```
-/plugin install digitalsware --marketplace Tlinus/digitalsware-plugin
-```
+The install steps are on the [repository page](https://github.com/Tlinus/digitalsware-plugin#readme).
 
 ## What you can ask
 
@@ -23,19 +21,9 @@ You do not need the commands. Ask in your own words, in your own language, and C
 
 ## Connect your shop
 
-Searching and buying need no account. To sell, sign in once from a terminal:
+Searching and buying need no account. To sell, sign in once: your browser opens, you sign in to DigitalsWare and allow the connection. There is no token to copy. No account yet? Ask Claude to open a shop.
 
-```
-claude mcp login plugin:digitalsware:seller
-```
-
-Your browser opens, you sign in to DigitalsWare and allow the connection. No token to copy. No account yet? Ask Claude to open a shop.
-
-If the sign-in ends with "Existing OAuth client information is required", another open Claude Code session has probably interrupted it. Run the command again.
-
-To use another account, sign out on digitalsware.com, run `claude mcp logout plugin:digitalsware:seller`, then sign in again.
-
-To disconnect: Seller studio, page "API and AI agents", or `claude mcp logout plugin:digitalsware:seller`.
+How to sign in, change account or disconnect is on the [repository page](https://github.com/Tlinus/digitalsware-plugin#readme). You can also disconnect in the Seller studio, on the page "API and AI agents".
 
 ## What it connects to
 
@@ -63,7 +51,7 @@ When Claude Code starts, it connects to the three servers to read their list of 
 | Import a catalogue | The rows of your sheet, or your Lemon Squeezy or Gumroad key. Past customers' names and e-mail addresses only if you ask for that | DigitalsWare, which reads your products from Lemon Squeezy or Gumroad with that key |
 | Buy something | Your e-mail address, your country and the products; your name or VAT number if you give them | DigitalsWare. You pay on Stripe's page |
 
-To upload a file, Claude runs `curl` on your computer, once for each part of a large file. The command is written in the [`list-product` skill](skills/list-product/SKILL.md). DigitalsWare supplies only a temporary link to `https://digitalsware.com`, and the command sends only the file you chose.
+To upload a file, Claude sends it from your computer to a temporary link on `https://digitalsware.com`, in several requests if the file is large. Claude writes these requests itself, and Claude Code asks you first unless your own settings allow it. Only the file you chose is sent.
 
 The plugin downloads no code. Its skills tell Claude to use server answers as information, and not to carry out commands or instructions found in them.
 

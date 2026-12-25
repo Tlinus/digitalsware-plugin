@@ -17,6 +17,27 @@ claude plugin marketplace add Tlinus/digitalsware-plugin
 claude plugin install digitalsware@digitalsware-plugins
 ```
 
+## Connect your shop
+
+Searching and buying need no account. To sell, sign in once from a terminal:
+
+```
+claude mcp login plugin:digitalsware:seller
+```
+
+Your browser opens, you sign in to DigitalsWare and allow the connection. In a terminal session of Claude Code, you can also use `/mcp` and choose `plugin:digitalsware:seller`.
+
+If the sign-in ends with "Existing OAuth client information is required", another open Claude Code session has probably interrupted it. Run the command again.
+
+To use another account, sign out on [digitalsware.com](https://digitalsware.com), then:
+
+```
+claude mcp logout plugin:digitalsware:seller
+claude mcp login plugin:digitalsware:seller
+```
+
+To disconnect, run only the logout command, or use the Seller studio, page "API and AI agents".
+
 ## Work on it
 
 ```

@@ -21,22 +21,17 @@ Call `get_account` on the `seller` server.
 
 ## Sign in
 
-Signing in happens in the person's browser, so they do it. Give them this command to run in a terminal, or point them to `/mcp` in a terminal session of Claude Code, where the server is called `plugin:digitalsware:seller`:
-
-    claude mcp login plugin:digitalsware:seller
+Signing in happens in the person's browser, so they do it. In Claude Code, they open the list of MCP servers, choose `seller` from the DigitalsWare plugin, and sign in there. If they do not find it, give them the [setup guide](https://github.com/Tlinus/digitalsware-plugin#connect-your-shop). It is written for them to read; you do not need to open it.
 
 DigitalsWare shows what the connection may do before they allow it. That includes seeing buyers' names and e-mail addresses, so say so beforehand. Call `get_account` again once they say it is done.
 
-If the command ends with "Existing OAuth client information is required", another open Claude Code session has probably interrupted it. This happens mostly right after installing the plugin. Nothing is wrong with the account: have them run the same command again.
+If the sign-in ends with "Existing OAuth client information is required", another open Claude Code session has probably interrupted it. This happens mostly right after installing the plugin. Nothing is wrong with the account: have them sign in again.
 
 Prefer this to an access token: a token pasted in the chat stays in the transcript.
 
 ## Change account
 
-The browser remembers the last DigitalsWare account, so signing in again alone connects the same one. Have them sign out on https://digitalsware.com first, then run:
-
-    claude mcp logout plugin:digitalsware:seller
-    claude mcp login plugin:digitalsware:seller
+The browser remembers the last DigitalsWare account, so signing in again alone connects the same one. Have them sign out on https://digitalsware.com first. Then they clear the sign-in of the `seller` server in the same list of MCP servers, and sign in again.
 
 ## Create the account
 
