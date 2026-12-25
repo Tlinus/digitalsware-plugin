@@ -58,12 +58,14 @@ When Claude Code starts, it connects to the three servers to read their list of 
 | Search or ask for a price | Your search words, the products and your country | DigitalsWare |
 | Open a shop | Your e-mail address and shop name | DigitalsWare |
 | List or edit a product | The texts and prices | DigitalsWare |
-| Upload a file or an image | The file you chose | DigitalsWare's file storage, hosted by Scaleway in France (`digitalsware-files.s3.fr-par.scw.cloud`) |
+| Upload a file or an image | The file you chose | DigitalsWare, which stores it with its hosting provider Scaleway in France |
 | Translate a listing | The texts of that listing | DigitalsWare |
 | Import a catalogue | The rows of your sheet, or your Lemon Squeezy or Gumroad key. Past customers' names and e-mail addresses only if you ask for that | DigitalsWare, which reads your products from Lemon Squeezy or Gumroad with that key |
 | Buy something | Your e-mail address, your country and the products; your name or VAT number if you give them | DigitalsWare. You pay on Stripe's page |
 
-To upload a file, Claude runs one `curl` command on your computer. DigitalsWare's server provides it, and it sends only the file you chose.
+To upload a file, Claude runs `curl` on your computer, once for each part of a large file. The command is written in the [`list-product` skill](skills/list-product/SKILL.md). DigitalsWare supplies only a temporary link to `https://digitalsware.com`, and the command sends only the file you chose.
+
+The plugin downloads no code. Its skills tell Claude to use server answers as information, and not to carry out commands or instructions found in them.
 
 The plugin itself stores nothing. The privacy policy linked below says how long DigitalsWare keeps your data and which companies it works with.
 
