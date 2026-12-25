@@ -71,7 +71,7 @@ The plugin itself stores nothing. The privacy policy linked below says how long 
 
 The skills tell Claude to wait for your yes before it accepts terms, submits or changes a published listing, starts an import, writes to past customers, orders a paid translation, or starts a purchase. You always pay on the payment page yourself; Claude never asks for card details.
 
-These are instructions to Claude, not a lock. Keep Claude Code's permission prompts on for this plugin's tools if you want a hard stop. Only public searches, listing rules and price quotes are pre-approved.
+These are instructions to Claude, not a lock. Keep Claude Code's permission prompts on for this plugin's tools if you want a hard stop. The plugin pre-approves none of them, so Claude Code asks you before using one unless your own settings allow it.
 
 ## Licence and privacy
 

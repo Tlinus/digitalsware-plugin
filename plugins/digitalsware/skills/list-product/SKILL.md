@@ -2,7 +2,6 @@
 name: list-product
 description: Create a DigitalsWare listing from a file on this computer or from a link, with a researched price, category, description, images and upload, then submit it after approval. Use when someone wants to sell, list, upload or publish an ebook, template, font, music, 3D model, dataset, prompt pack, Claude skill, code or course on DigitalsWare, or to fix, improve or finish a DigitalsWare draft.
 argument-hint: "[file, folder or link]"
-allowed-tools: mcp__plugin_digitalsware_seller__search_catalog, mcp__plugin_digitalsware_seller__get_product, mcp__plugin_digitalsware_seller__list_categories, mcp__plugin_digitalsware_seller__get_listing_rules
 ---
 
 # List a product on DigitalsWare

@@ -2,7 +2,6 @@
 name: find-and-buy
 description: Search the DigitalsWare marketplace for digital files (ebooks, templates, planners, fonts, music, 3D models, game assets, prompts, code), compare them, get the exact total with tax, and prepare a purchase the person pays themselves. Use when someone wants to find, compare or buy a digital product and mentions DigitalsWare, or asks for the status or files of a DigitalsWare purchase. No account needed.
 argument-hint: "[what you are looking for]"
-allowed-tools: mcp__plugin_digitalsware_shopping__search_catalog, mcp__plugin_digitalsware_shopping__get_product, mcp__plugin_digitalsware_shopping__quote_purchase
 ---
 
 # Find and buy on DigitalsWare
