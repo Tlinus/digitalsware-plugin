@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "seller": {
+      "type": "http",
+      "url": "https://digitalsware.com/mcp"
+    },
+    "onboarding": {
+      "type": "http",
+      "url": "https://digitalsware.com/mcp/onboarding"
+    },
+    "shopping": {
+      "type": "http",
+      "url": "https://digitalsware.com/mcp/shopping"
+    }
+  }
+}

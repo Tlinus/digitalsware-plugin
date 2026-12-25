@@ -1,0 +1,14 @@
+{
+  "name": "digitalsware-plugins",
+  "description": "Claude Code plugins for DigitalsWare, the marketplace for digital files.",
+  "owner": {
+    "name": "DigitalsWare"
+  },
+  "plugins": [
+    {
+      "name": "digitalsware",
+      "source": "./plugins/digitalsware",
+      "description": "Sell digital files on DigitalsWare, or find and buy them, from Claude Code."
+    }
+  ]
+}

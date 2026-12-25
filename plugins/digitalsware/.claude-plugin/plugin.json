@@ -1,0 +1,26 @@
+{
+  "name": "digitalsware",
+  "displayName": "DigitalsWare",
+  "version": "0.1.0",
+  "description": "Sell digital files on DigitalsWare, or find and buy them: open a shop, list a file from your computer, translate listings, import a catalogue, read your sales, and get an exact quote before you buy.",
+  "author": {
+    "name": "DigitalsWare",
+    "url": "https://digitalsware.com"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/Tlinus/digitalsware-plugin",
+  "homepage": "https://digitalsware.com/en/developers",
+  "documentationUrl": "https://digitalsware.com/en/developers",
+  "supportUrl": "https://digitalsware.com/en/contact",
+  "privacyPolicyUrl": "https://digitalsware.com/en/legal/privacy",
+  "termsOfServiceUrl": "https://digitalsware.com/en/legal/terms",
+  "keywords": [
+    "digitalsware",
+    "marketplace",
+    "digital-products",
+    "ebooks",
+    "templates",
+    "ecommerce",
+    "mcp"
+  ]
+}
