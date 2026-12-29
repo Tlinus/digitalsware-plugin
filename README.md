@@ -38,6 +38,10 @@ claude mcp login plugin:digitalsware:seller
 
 To disconnect, run only the logout command, or use the Seller studio, page "API and AI agents".
 
+## Sell your own Claude skills
+
+If you write skills or prompt packs, you can sell them as ZIP files on DigitalsWare. [Sell Claude skills and prompts](https://digitalsware.com/en/sell/claude-skills-and-prompts) explains who can use a skill, how to prepare the ZIP and how to set a price.
+
 ## Work on it
 
 ```
